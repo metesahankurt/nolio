@@ -266,3 +266,9 @@ logolar ve `apps/native/src-tauri/` içindeki tüm masaüstü ve mobil ikonlar (
 <div align="center">
   <sub>GitHub: <a href="https://github.com/metesahankurt/nolio">metesahankurt/nolio</a> · License: <a href="LICENSE">MIT</a></sub>
 </div>
+
+## Publication status
+
+The previously listed address was `https://nolio-native.vercel.app`. Vercel returned HTTP 404 (`DEPLOYMENT_NOT_FOUND`). No replacement address has been verified (checked 2026-12-14).
+
+Önceki web yayını HTTP 404 veriyor. Yeni bir yayın adresi doğrulanamadı.
