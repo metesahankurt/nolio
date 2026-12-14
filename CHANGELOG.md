@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.9.5](https://github.com/metesahankurt/nolio/compare/v2.9.4...v2.9.5) (2026-12-14)
+
+
+### Documentation
+
+* record the previous publication status ([4f2ab65](https://github.com/metesahankurt/nolio/commit/4f2ab65265c27a49918740e4d4adb3d4c47b1c32))
+
 ## [2.9.4](https://github.com/metesahankurt/nolio/compare/v2.9.3...v2.9.4) (2026-07-16)
 
 
